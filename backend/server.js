@@ -10,9 +10,11 @@ const app = express();
 app.use(cors());
 app.use(express.json());
 
-// connect to local MongoDB
+const MONGO_URI = process.env.MONGO_URI || "mongodb://127.0.0.1:27017/college_lms";
+
+// connect to MongoDB (uses MONGO_URI in production, local MongoDB by default)
 mongoose
-  .connect("mongodb://127.0.0.1:27017/college_lms")
+  .connect(MONGO_URI)
   .then(async () => {
     console.log("MongoDB connected");
 
@@ -170,6 +172,8 @@ app.put("/return/:id", async (req, res) => {
   }
 });
 
-app.listen(5000, () => {
-  console.log("Server running on http://localhost:5000");
+const PORT = process.env.PORT || 5000;
+
+app.listen(PORT, () => {
+  console.log(`Server running on http://localhost:${PORT}`);
 });
