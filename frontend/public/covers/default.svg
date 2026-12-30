@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="140" viewBox="0 0 220 140">
+  <rect width="220" height="140" fill="#666666"/>
+  <rect x="12" y="12" width="196" height="116" fill="none" stroke="#cccccc" stroke-width="2"/>
+  <text x="110" y="68" text-anchor="middle" fill="#ffffff" font-family="Arial, sans-serif" font-size="18" font-weight="bold">BOOK</text>
+  <text x="110" y="90" text-anchor="middle" fill="#e5e5e5" font-family="Arial, sans-serif" font-size="12">Library Copy</text>
+</svg>
