@@ -1,6 +1,8 @@
 import { useState } from "react";
 
-const API = import.meta.env.VITE_API_URL || "http://localhost:5000";
+const API =
+  import.meta.env.VITE_API_URL ||
+  (import.meta.env.PROD ? "/api" : "http://localhost:5000");
 
 function Login({ onLogin }) {
   const [username, setUsername] = useState("");
